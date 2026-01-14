@@ -446,7 +446,7 @@ This project goes beyond visualization:
 
 
 
-**Prince Tiwari**
+**Shaiqua Perween**
 
 UIDAI Hackathon Project
 
